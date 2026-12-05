@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#0a0612">
+<title>Vape Shop</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="app">
+  <header class="header">
+    <div class="brand">
+      <div class="brand-mark">V</div>
+      <div class="brand-text">
+        <div class="brand-name" id="shopName">VAPE SHOP</div>
+        <div class="brand-sub" id="prodCount">загрузка…</div>
+      </div>
+    </div>
+  </header>
+
+  <div class="categories" id="categories"></div>
+
+  <main class="products" id="products"></main>
+
+  <button class="cart-fab" id="cartFab">
+    <span class="fab-left">🛒 Корзина <span id="cartBadge" class="badge">0</span></span>
+    <span id="cartTotal">0 ₽</span>
+  </button>
+
+  <div class="modal-overlay" id="overlay"></div>
+
+  <div class="cart-sheet" id="cartSheet">
+    <div class="sheet-handle"></div>
+    <div class="sheet-header">
+      <h2>Корзина</h2>
+      <button class="close-btn" id="closeCart">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span>Итого</span>
+        <span id="cartFinal">0 ₽</span>
+      </div>
+      <button class="checkout-btn" id="checkoutBtn">Оформить заказ</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+</div>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
